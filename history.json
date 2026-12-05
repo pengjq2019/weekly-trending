@@ -1,22 +1,20 @@
 {
-  "last_run_date": "11/28",
-  "last_run_iso": "2026-11-28T08:40:21.080488",
+  "last_run_date": "12/05",
+  "last_run_iso": "2026-12-05T08:46:23.379169",
   "last_repos": [
-    "backnotprop/plannotator",
-    "google-labs-code/stitch-skills",
-    "GoogleChrome/modern-web-guidance-src",
-    "n8n-io/nod",
-    "alibaba/open-code-review",
+    "anthropics/formal-math",
+    "p-e-w/heretic",
+    "zhouxiaoka/autoclip",
     "mvanhorn/last30days-skill",
-    "ChromeDevTools/chrome-devtools-mcp",
-    "tradermonty/claude-trading-skills",
-    "ag-ui-protocol/ag-ui",
-    "meta/astryx",
-    "pookjw/HermesEnabler",
-    "we-promise/sure",
-    "obsidianmd/obsidian-skills",
-    "dream-num/univer",
-    "kajisho5/ffmpeg-skill"
+    "VoltAgent/awesome-design-md",
+    "cathrynlavery/diagram-design",
+    "HKUDS/CLI-Anything",
+    "obra/superpowers",
+    "google-labs-code/stitch-skills",
+    "stablyai/orca",
+    "toeverything/AFFiNE",
+    "yc-software/qm",
+    "cursor/plugins"
   ],
   "history_archive": {
     "debpalash/VoiceStudio": {
@@ -49,7 +47,8 @@
     },
     "obra/superpowers": {
       "first_seen": "11/02",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/05"
     },
     "JetBrains/thinkrail": {
       "first_seen": "11/02",
@@ -181,8 +180,8 @@
     },
     "google-labs-code/stitch-skills": {
       "first_seen": "11/21",
-      "times_seen": 2,
-      "last_seen": "11/28"
+      "times_seen": 3,
+      "last_seen": "12/05"
     },
     "GoogleChrome/modern-web-guidance-src": {
       "first_seen": "11/21",
@@ -196,8 +195,8 @@
     },
     "mvanhorn/last30days-skill": {
       "first_seen": "11/21",
-      "times_seen": 2,
-      "last_seen": "11/28"
+      "times_seen": 3,
+      "last_seen": "12/05"
     },
     "ChromeDevTools/chrome-devtools-mcp": {
       "first_seen": "11/21",
@@ -235,6 +234,46 @@
     },
     "obsidianmd/obsidian-skills": {
       "first_seen": "11/28",
+      "times_seen": 1
+    },
+    "anthropics/formal-math": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "p-e-w/heretic": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "zhouxiaoka/autoclip": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "VoltAgent/awesome-design-md": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "cathrynlavery/diagram-design": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "HKUDS/CLI-Anything": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "stablyai/orca": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "toeverything/AFFiNE": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "yc-software/qm": {
+      "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "cursor/plugins": {
+      "first_seen": "12/05",
       "times_seen": 1
     }
   }
