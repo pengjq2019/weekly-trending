@@ -1,20 +1,24 @@
 {
-  "last_run_date": "12/05",
-  "last_run_iso": "2026-12-05T08:46:23.379169",
+  "last_run_date": "12/12",
+  "last_run_iso": "2026-12-12T15:22:10.488404",
   "last_repos": [
-    "anthropics/formal-math",
-    "p-e-w/heretic",
-    "zhouxiaoka/autoclip",
-    "mvanhorn/last30days-skill",
-    "VoltAgent/awesome-design-md",
-    "cathrynlavery/diagram-design",
-    "HKUDS/CLI-Anything",
-    "obra/superpowers",
-    "google-labs-code/stitch-skills",
+    "magnitudedev/magnitude",
+    "jesdga95/basalt",
+    "BitterSecurity/Decepticon",
+    "langbot-app/LangBot",
+    "thesysdev/openui",
+    "Niko1221/Strata",
+    "andrewyng/openworker",
+    "Infisical/infisical",
     "stablyai/orca",
-    "toeverything/AFFiNE",
-    "yc-software/qm",
-    "cursor/plugins"
+    "mksglu/context-mode",
+    "jundot/omlx",
+    "VoltAgent/awesome-design-md",
+    "PurpleDoubleD/locally-uncensored",
+    "unslothai/unsloth",
+    "bitcoin/bitcoin",
+    "koala73/worldmonitor",
+    "ArnasDon/wacrm"
   ],
   "history_archive": {
     "debpalash/VoiceStudio": {
@@ -250,7 +254,8 @@
     },
     "VoltAgent/awesome-design-md": {
       "first_seen": "12/05",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/12"
     },
     "cathrynlavery/diagram-design": {
       "first_seen": "12/05",
@@ -262,7 +267,8 @@
     },
     "stablyai/orca": {
       "first_seen": "12/05",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/12"
     },
     "toeverything/AFFiNE": {
       "first_seen": "12/05",
@@ -274,6 +280,66 @@
     },
     "cursor/plugins": {
       "first_seen": "12/05",
+      "times_seen": 1
+    },
+    "magnitudedev/magnitude": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "jesdga95/basalt": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "BitterSecurity/Decepticon": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "langbot-app/LangBot": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "thesysdev/openui": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "Niko1221/Strata": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "andrewyng/openworker": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "Infisical/infisical": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "mksglu/context-mode": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "jundot/omlx": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "unslothai/unsloth": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "bitcoin/bitcoin": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "koala73/worldmonitor": {
+      "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "ArnasDon/wacrm": {
+      "first_seen": "12/12",
       "times_seen": 1
     }
   }
