@@ -1,24 +1,23 @@
 {
-  "last_run_date": "12/12",
-  "last_run_iso": "2026-12-12T15:22:10.488404",
+  "last_run_date": "12/19",
+  "last_run_iso": "2026-12-19T05:55:23.155423",
   "last_repos": [
-    "magnitudedev/magnitude",
-    "jesdga95/basalt",
     "BitterSecurity/Decepticon",
-    "langbot-app/LangBot",
-    "thesysdev/openui",
-    "Niko1221/Strata",
-    "andrewyng/openworker",
-    "Infisical/infisical",
-    "stablyai/orca",
+    "twobirdsfly/Hentai-Park",
     "mksglu/context-mode",
-    "jundot/omlx",
-    "VoltAgent/awesome-design-md",
-    "PurpleDoubleD/locally-uncensored",
-    "unslothai/unsloth",
-    "bitcoin/bitcoin",
+    "openai/plugins",
+    "langbot-app/LangBot",
+    "Ray-lea/Argus",
+    "zed-industries/gpui",
+    "shanraisshan/claude-code-best-practice",
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "magnitudedev/magnitude",
     "koala73/worldmonitor",
-    "ArnasDon/wacrm"
+    "NousResearch/hermes-agent",
+    "Leonxlnx/cinetic",
+    "shiyu-coder/Kronos",
+    "jesdga95/basalt",
+    "stablyai/orca"
   ],
   "history_archive": {
     "debpalash/VoiceStudio": {
@@ -267,8 +266,8 @@
     },
     "stablyai/orca": {
       "first_seen": "12/05",
-      "times_seen": 2,
-      "last_seen": "12/12"
+      "times_seen": 3,
+      "last_seen": "12/19"
     },
     "toeverything/AFFiNE": {
       "first_seen": "12/05",
@@ -284,19 +283,23 @@
     },
     "magnitudedev/magnitude": {
       "first_seen": "12/12",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/19"
     },
     "jesdga95/basalt": {
       "first_seen": "12/12",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/19"
     },
     "BitterSecurity/Decepticon": {
       "first_seen": "12/12",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/19"
     },
     "langbot-app/LangBot": {
       "first_seen": "12/12",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/19"
     },
     "thesysdev/openui": {
       "first_seen": "12/12",
@@ -316,7 +319,8 @@
     },
     "mksglu/context-mode": {
       "first_seen": "12/12",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/19"
     },
     "jundot/omlx": {
       "first_seen": "12/12",
@@ -336,10 +340,47 @@
     },
     "koala73/worldmonitor": {
       "first_seen": "12/12",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/19"
     },
     "ArnasDon/wacrm": {
       "first_seen": "12/12",
+      "times_seen": 1
+    },
+    "twobirdsfly/Hentai-Park": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "openai/plugins": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "Ray-lea/Argus": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "zed-industries/gpui": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "NousResearch/hermes-agent": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "Leonxlnx/cinetic": {
+      "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "shiyu-coder/Kronos": {
+      "first_seen": "12/19",
       "times_seen": 1
     }
   }
