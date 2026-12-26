@@ -1,23 +1,22 @@
 {
-  "last_run_date": "12/19",
-  "last_run_iso": "2026-12-19T05:55:23.155423",
+  "last_run_date": "12/26",
+  "last_run_iso": "2026-12-26T06:59:05.555643",
   "last_repos": [
-    "BitterSecurity/Decepticon",
-    "twobirdsfly/Hentai-Park",
-    "mksglu/context-mode",
-    "openai/plugins",
-    "langbot-app/LangBot",
-    "Ray-lea/Argus",
-    "zed-industries/gpui",
-    "shanraisshan/claude-code-best-practice",
-    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "magnitudedev/magnitude",
-    "koala73/worldmonitor",
-    "NousResearch/hermes-agent",
     "Leonxlnx/cinetic",
-    "shiyu-coder/Kronos",
-    "jesdga95/basalt",
-    "stablyai/orca"
+    "deepseek-ai/3FS",
+    "kalil0321/reverse-api-engineer",
+    "fastrepl/anarlog",
+    "shanraisshan/claude-code-best-practice",
+    "NVIDIA/garak",
+    "HKUDS/Vibe-Trading",
+    "sickn33/agentic-awesome-skills",
+    "Ray-lea/Argus",
+    "immich-app/immich",
+    "anomalyco/rune",
+    "google-gemini/gemini-skills",
+    "1jehuang/jcode",
+    "0x4m4/hexstrike-ai",
+    "Jakubantalik/transitions.dev"
   ],
   "history_archive": {
     "debpalash/VoiceStudio": {
@@ -357,7 +356,8 @@
     },
     "Ray-lea/Argus": {
       "first_seen": "12/19",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/26"
     },
     "zed-industries/gpui": {
       "first_seen": "12/19",
@@ -365,7 +365,8 @@
     },
     "shanraisshan/claude-code-best-practice": {
       "first_seen": "12/19",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/26"
     },
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
       "first_seen": "12/19",
@@ -377,10 +378,59 @@
     },
     "Leonxlnx/cinetic": {
       "first_seen": "12/19",
-      "times_seen": 1
+      "times_seen": 2,
+      "last_seen": "12/26"
     },
     "shiyu-coder/Kronos": {
       "first_seen": "12/19",
+      "times_seen": 1
+    },
+    "deepseek-ai/3FS": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "kalil0321/reverse-api-engineer": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "fastrepl/anarlog": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "NVIDIA/garak": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "HKUDS/Vibe-Trading": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "sickn33/agentic-awesome-skills": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "immich-app/immich": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "anomalyco/rune": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "google-gemini/gemini-skills": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "1jehuang/jcode": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "0x4m4/hexstrike-ai": {
+      "first_seen": "12/26",
+      "times_seen": 1
+    },
+    "Jakubantalik/transitions.dev": {
+      "first_seen": "12/26",
       "times_seen": 1
     }
   }
